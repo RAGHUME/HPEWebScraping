@@ -183,7 +183,7 @@ Always add delays between requests to avoid overloading servers.
 
 ## 👤 Author
 
-**Vasu**
+**Raghu**
 - Built as part of a data science web scraping learning project
 - Tools: Python, Selenium, BeautifulSoup, Pandas
 
